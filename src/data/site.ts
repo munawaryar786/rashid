@@ -1,0 +1,30 @@
+﻿export const site = {
+  name: "Rashid Minhas Group of Schools Alipur",
+  alternateName: "Rashid Minhas Higher Secondary School Ali Pur",
+  shortName: "Rashid Minhas Schools",
+  tagline: "Proud to be a Minhasian",
+  since: "Since 1990",
+  motto: "Do the Right, Fear No Man",
+  address: "College Chowk / Panjnad Road, Alipur, District Muzaffargarh, Punjab, Pakistan",
+  website: "rashidminhasschool.com.pk",
+  email: "info@rashidminhasschool.com.pk",
+  logo: "/images/logo/school-logo.png",
+  logoWhite: "/images/logo/school-logo-white.png",
+  ogImage: "/images/og/rashid-minhas-og.svg",
+  phones: ["0334-7675556", "0333-7675556", "0302-7777092", "0332-7675556"],
+  whatsapp: "923347675556",
+  brandLines: [
+    "Since 1990",
+    "Proud to be a Minhasian",
+    "Do the Right, Fear No Man",
+    "Where Students Are Achievers",
+    "We Teach, You Learn",
+    "سکول ہو تو صرف منہاس",
+  ],
+  social: {
+    facebook: "#",
+    instagram: "#",
+    youtube: "#",
+  },
+} as const;
+

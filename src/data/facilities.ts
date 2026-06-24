@@ -1,0 +1,20 @@
+export const facilities = [
+  "Library",
+  "Online Classes",
+  "Parent Meetings",
+  "Mess / Food",
+  "Prayer Facility",
+  "Snooker",
+  "Volleyball",
+  "Table Tennis",
+  "Badminton",
+  "Cricket",
+  "Physics Lab",
+  "Chemistry Lab",
+  "Biology Lab",
+  "Computer Lab",
+  "Hostel",
+].map((name) => ({
+  name,
+  description: `${name} support for a disciplined, student-focused learning environment.`,
+}));

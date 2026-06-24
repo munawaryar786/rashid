@@ -1,0 +1,15 @@
+export const siteRoutes = [
+  { label: "Home", href: "/", priority: 1, changeFrequency: "weekly" },
+  { label: "About", href: "/about", priority: 0.8, changeFrequency: "monthly" },
+  { label: "Leadership", href: "/leadership", priority: 0.8, changeFrequency: "monthly" },
+  { label: "Campuses", href: "/campuses", priority: 0.8, changeFrequency: "monthly" },
+  { label: "Academics", href: "/academics", priority: 0.85, changeFrequency: "monthly" },
+  { label: "Achievements", href: "/achievements", priority: 0.85, changeFrequency: "monthly" },
+  { label: "Position Holders", href: "/position-holders", priority: 0.85, changeFrequency: "monthly" },
+  { label: "Facilities", href: "/facilities", priority: 0.75, changeFrequency: "monthly" },
+  { label: "Hostel Life", href: "/hostel-life", priority: 0.75, changeFrequency: "monthly" },
+  { label: "Sports & Events", href: "/sports-events", priority: 0.75, changeFrequency: "monthly" },
+  { label: "Gallery", href: "/gallery", priority: 0.75, changeFrequency: "monthly" },
+  { label: "Admissions", href: "/admissions", priority: 0.9, changeFrequency: "weekly" },
+  { label: "Contact", href: "/contact", priority: 0.85, changeFrequency: "monthly" },
+] as const;

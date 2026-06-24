@@ -1,0 +1,15 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="1200" height="630" fill="#F8FAFC"/>
+  <path d="M0 0H1200V630H0V0Z" fill="#006B3F"/>
+  <path d="M755 -90C948 30 1058 196 1200 250V630H444C508 506 524 358 599 218C638 145 687 27 755 -90Z" fill="#FACC15" fill-opacity="0.94"/>
+  <circle cx="190" cy="174" r="86" fill="#FFFFFF"/>
+  <circle cx="190" cy="174" r="70" fill="#006B3F"/>
+  <path d="M190 100L207 150H260L217 181L234 232L190 201L146 232L163 181L120 150H173L190 100Z" fill="#FACC15"/>
+  <text x="80" y="345" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="800" fill="#FFFFFF">Rashid Minhas</text>
+  <text x="80" y="415" font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="800" fill="#FFFFFF">Group of Schools Alipur</text>
+  <text x="82" y="480" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#FACC15">Since 1990 • Proud to be a Minhasian</text>
+  <text x="82" y="535" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="600" fill="#FFFFFF" fill-opacity="0.86">Discipline. Excellence. Pride.</text>
+  <rect x="812" y="398" width="274" height="72" rx="36" fill="#006B3F"/>
+  <text x="949" y="444" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="800" fill="#FFFFFF">Admissions Open</text>
+</svg>
